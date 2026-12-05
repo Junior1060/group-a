@@ -1,0 +1,15 @@
+# Raw APSS photos, kept local.
+APSS web images.zip
+
+# Temporary file make-pdf.py writes while building a PDF
+docs/final/*.tmp.html
+
+# Draft sources for the final report. The submitted PDF was edited by the team
+# afterwards, so these no longer match it and stay local.
+docs/final/Project-Report-and-Lessons-Learned.md
+docs/final/make-pdf.py
+docs/final/plugin-appendix-data.md
+docs/final/images/
+
+# The WordPress build files and setup notes stay local. Only the project README goes on GitHub.
+src/
